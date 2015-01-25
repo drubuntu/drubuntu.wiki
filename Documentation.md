@@ -8,7 +8,7 @@ choose your topic:
 
 [What Passwords does Drubuntus automated installation set](https://github.com/drubuntu/drubuntu/wiki/English/#passwords)
 
-[How to change passwords?][What ways to install Drubuntu are provided](https://github.com/drubuntu/drubuntu/wiki/English/change-passwords#)
+[How to change passwords?](https://github.com/drubuntu/drubuntu/wiki/English/change-passwords#)
 
 [How to set up a second network adapter to communicate with a Windows host]
 (https://github.com/drubuntu/drubuntu/wiki/English/host-only-adapter#)
