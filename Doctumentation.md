@@ -2,7 +2,7 @@
 
 choose your topic:
 
-[What is Drubuntu](https://github.com/drubuntu/drubuntu/wiki/en/#what-is-drubuntu)
+[What is Drubuntu](https://github.com/drubuntu/drubuntu/wiki/English/#what-is-drubuntu)
 
 [What ways to install Drubuntu are provided](https://github.com/drubuntu/drubuntu/wiki/installation)
 
