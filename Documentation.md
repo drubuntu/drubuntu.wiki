@@ -10,7 +10,7 @@ choose your topic:
 
 [How to change passwords?][What ways to install Drubuntu are provided](https://github.com/drubuntu/drubuntu/wiki/English/change-passwords#)
 
-[How to set up a second network adapter to communicate with a Windows host
+[How to set up a second network adapter to communicate with a Windows host]
 (https://github.com/drubuntu/drubuntu/wiki/English/host-only-adapter#)
 
 [How to access Drupal](https://github.com/drubuntu/drubuntu/wiki/English/access-drupal-project-websites)
