@@ -13,22 +13,22 @@ click here
 
 ## Passwords<a name="passwords"></a>
 
-###Drupal 7 and Drupal 8
+### Drupal 7 and Drupal 8
 
 username admin
 password 123456
 
-###MySql
+### MySql
 
 user     root
 password MyRoot
 
-###User credentials
+### User credentials
 
 User:     drupal 
 password: drupal
 
-###Mysql databases Drupal 7 Drupal 8
+### Mysql databases Drupal 7 Drupal 8
 
 User:     drupal 
 password: drupal
