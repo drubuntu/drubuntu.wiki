@@ -1,8 +1,31 @@
 ## What is Drubuntu<a name="what-is-drubuntu"></a>
 
+Drubuntu is a development platform fpr Druüal 7 and drupal 8 based on Ubuntu. It brings a stabel and easy to use development server in addition to features like memcahce apc varnish uuploadprogress, etc. You are also able to install the desktop environment of Your choice. As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. 
+
 ## Installation<a name="installation"></a>
 
+There are two different Ways to install Drubuntu
+
+### in an existing system
+click here
+###From a downloadable ISO
+click here
+
 ## Passwords<a name="passwords"></a>
+drupal 7 and Drupal 8
+
+username admin
+password 123456
+
+MySql
+
+user     root
+password MyRoot
+
+User crediterials
+
+User:     drupal 
+password: drupal
 
 ## Change passwords<a name="chage-passwords"></a>
 
