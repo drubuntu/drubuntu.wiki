@@ -12,20 +12,27 @@ click here
 click here
 
 ## Passwords<a name="passwords"></a>
-drupal 7 and Drupal 8
+
+###Drupal 7 and Drupal 8
 
 username admin
 password 123456
 
-MySql
+###MySql
 
 user     root
 password MyRoot
 
-User crediterials
+###User credentials
 
 User:     drupal 
 password: drupal
+
+###Mysql databases Drupal 7 Drupal 8
+
+User:     drupal 
+password: drupal
+
 
 ## Change passwords<a name="chage-passwords"></a>
 
