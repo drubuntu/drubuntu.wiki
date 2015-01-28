@@ -45,32 +45,19 @@ password: drupal
 ##Virtual Box
 
 1. Go to Virtual Machines settins Page
-
 ![Recommended Settings For Installation](https://drubuntu.github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
-
 2. Click the Add button
-
 3. choose virtual host only adapter
-
 ![Choosing Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/vmware-network-adapter-settings.png)
-
 4. click finish
-
 5. Go to Network and sharing center in your windows control panel 
-
 6. click "Change adapter Settings" on the left side of the window.
-
 7. right click  VMware Network Adapter VMnet1 and select status.
-
 8. Click the details button
-
 9. note the ipv4 address and the ipv4 netmask somewhere.
-
-10 Power on your virtual Machine with Drubuntu
-
-11 Enter sudo dru-setip
-
-12 You'll see the following assistent:
+10. Power on your virtual Machine with Drubuntu
+11. Enter sudo dru-setip
+12. You'll see the following assistent:
 
 
 ## VMware
