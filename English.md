@@ -57,7 +57,7 @@ password: drupal
 7. right click  VMware Network Adapter VMnet1 and select status.
 8. Click the details button
 9. <img src="http://drubuntu.github.io/drubuntu/images/wiki/note.png" style="float:left;height:128px;width:128px;" />  Note the ipv4 address and the ipv4 netmask somewhere.
-10. <img src="http://drubuntu.github.io/drubuntu/images/wiki/power.png" style="float:left;height:128px;width:128px;" /> Power on your virtual Machine with Drubuntu
+10. <img src="http://drubuntu.github.io/drubuntu/images/wiki/power.png" style="float:left;height:128px;width:128px;"  /> Power on your virtual Machine with Drubuntu
 11. Enter sudo dru-setip
 12. You'll see the following assistant:
 
