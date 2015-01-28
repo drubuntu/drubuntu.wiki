@@ -46,17 +46,17 @@ password: drupal
 
 1. Go to Virtual Machines settins Page
 
-![Recommended Settings For Installation](https://drubuntu/github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
+![Recommended Settings For Installation](https://drubuntu.github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
 
-2, Click the Add buttn
+2, Click the Add button
 
 3. Add a second network adapter
 
-![Adding A Second Network Adapter](https://drubuntu/github.io/drubuntu/images/wiki/vmware-add-network-adapter.png)
+![Adding A Second Network Adapter](https://drubuntu.github.io//images/wiki/vmware-add-network-adapter.png)
 
 4. choose virtual host only adapter
 
-![Choosing Host Only Adapter](https://drubuntu.github.io/drubuntu/images/wiki/vmware-network-adapter-settings.png)
+![Choosing Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/vmware-network-adapter-settings.png)
 
 
 ## VMware
