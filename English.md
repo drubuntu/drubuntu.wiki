@@ -50,21 +50,17 @@ password: drupal
 
 2, Click the Add button
 
-3. Add a second network adapter
-
-![Adding A Second Network Adapter](https://drubuntu.github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
-
-4. choose virtual host only adapter
+3. choose virtual host only adapter
 
 ![Choosing Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/vmware-network-adapter-settings.png)
 
-5. click finish
+4. click finish
 
-6. Go to Network and sharing center in your windows control panel 
+5. Go to Network and sharing center in your windows control panel 
 
-7. click "Change adapter Settings" on the left side of the window.
+6. click "Change adapter Settings" on the left side of the window.
 
-8. right click  VMware Network Adapter VMnet1 and select status.
+7. right click  VMware Network Adapter VMnet1 and select status.
 
 8. Click the details button
 
