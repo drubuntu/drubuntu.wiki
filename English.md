@@ -58,7 +58,7 @@ password: drupal
 8. <img src="http://drubuntu.github.io/drubuntu/images/wiki/click.png" height="128px" widthh="128px" style="float:left;" /> Click the details button
 9. <img src="http://drubuntu.github.io/drubuntu/images/wiki/note.png" height="128px" widthh="128px" style="float:left;" />  Note the ipv4 address and the ipv4 netmask somewhere.
 10. <img src="http://drubuntu.github.io/drubuntu/images/wiki/power.png" height="128px" width="128px" style="float:left;"  /> Power on your virtual Machine with Drubuntu
-11. Enter sudo dru-setip
+11. <img src="http://drubuntu.github.io/drubuntu/images/wiki/terminal.png" height="128px" widthh="128px" style="float:left;" />  Enter sudo dru-setip
 12. You'll see the following assistant:
 
 ## How to access Drupal<a name="access-drupal-project-wensites"></a>
