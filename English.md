@@ -7,9 +7,9 @@ Drubuntu is a development platform fpr Druüal 7 and drupal 8 based on Ubuntu. I
 There are two different Ways to install Drubuntu
 
 ### in an existing system
-[click here](https://github.com/drubuntu/installation/master/README.md/#installation)
+[click here](https://github.com/drubuntu/installation/blob/master/README.md/#installation)
 ###From a downloadable ISO
-click here
+[click here](https://github.com/drubuntu/installation/blob/master/README.md/#iso)
 
 ## Passwords<a name="passwords"></a>
 
