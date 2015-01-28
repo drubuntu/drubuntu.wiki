@@ -46,7 +46,7 @@ password: drupal
 
 1. Go to Virtual Machines settins Page
 
-![Recommended Settings For Installation](https://drubuntu/github.io/drubuntu/images/wiki/vmware-requirememts-installation.PNG)
+![Recommended Settings For Installation](https://drubuntu/github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
 
 2, Click the Add buttn
 
