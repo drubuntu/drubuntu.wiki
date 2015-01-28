@@ -52,11 +52,11 @@ password: drupal
 
 3. Add a second network adapter
 
-![Adding A Second Network Adapter](https://drubuntu/github.io/drubuntu/images/wiki/vmware-add-network-adapter.PNG)
+![Adding A Second Network Adapter](https://drubuntu/github.io/drubuntu/images/wiki/vmware-add-network-adapter.png)
 
 4. choose virtual host only adapter
 
-![Choosing Host Only Adapter](https://drubuntu/github.io/drubuntu/images/wiki/vmware-network-adapter-settings.PNG)
+![Choosing Host Only Adapter](http://drubuntu.github.io/drubuntu/images/wiki/vmware-host-only-adapter-settings.png)
 
 
 ## VMware
