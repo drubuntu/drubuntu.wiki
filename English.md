@@ -42,6 +42,22 @@ password: drupal
 
 ## How to set up an host only adapter to comunicate with the vms host<a name="host-only-adapter"></a>
 
+##Virtual Box
+
+1. Go to Virtual Machines settins Page
+![Recommended Settings For Installation](https://drubuntu/github.io/drubuntu/images/wiki/vmware-requirememts-installation)
+
+2, Click the Add buttn
+
+3. Add a second network adapter
+![Adding A Second Network Adapter](https://drubuntu/github.io/drubuntu/images/wiki/vmware-add-network-adapter)
+
+4. choose virtual host only adapter
+![Choosing Host Only Adapter](https://drubuntu/github.io/drubuntu/images/wiki/vmware-network-adapter-settings)
+
+
+## VMware
+
 ## How to access Drupal<a name="access-drupal-project-wensites"></a>
 
 ## How to set up a second site<a name="multisite-setup"></a>
