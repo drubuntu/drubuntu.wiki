@@ -77,13 +77,49 @@ password: drupal
 You can access drupal in serveral differen way:
 
 Drupal 7 is reachable at http://drupal.dev  and www.drupal.dev
+
 Drupal8  is reachable at http://drupal8.dev and www.drupal8,dev
 
 If you like to use Windows to edit your site you can follow the guide above and add these domains to your hosts config file
 ## How to set up a second site<a name="multisite-setup"></a>
 
+Enter sudo dru-newite and follow the advice.
+
 ## How to set up a sub domain<a name="subdomain-setup"></a>
+
+Enter sudo dru-newsubdomain and follow the advice.
 
 ## Features<a name="features"></a>
 
+Currently Drubuntu provides the following features:+
+
+- APC for PHP
+- xDebu for PHP
+- Memcahced for Drupal 7
+- Varnish for Drupal 7
+- Githubs Atom Text Editor
+- Aptana Studio 3
+- Advanced git support for Aptana Studio 3
+- XdebugSupport for Apßtana Studio 3
+- ProFtpD to exchange files with windows easily and support drupals installation fatures.
+- A collection of the most popular browsers to test your Drupal projects
+- Bootstrap 3 with sass for Drupal 7 (grunt sass and bootstrap are delivered)
+
 ##Installation of features and desktop environments <a name="install-features"></a>
+
+For features: Enter sudo dru-features and choose a feature you like
+For Desktops: Enter dru-desktopchooser and choose the Desktop you like.
+
+To see a selection of instalable desktop your can visit our [Website](drubuntu.github.io/drubuntu)
+
+- Cinnamon
+- Enlightenment
+- Gonme 3
+- KDE
+- LXDE
+- MATE
+- Pantheon
+- Unity
+- Xfce
+
+With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
