@@ -44,6 +44,8 @@ password: drupal
 
 ##Virtual Box
 
+## VMware
+
 1. Go to Virtual Machines settins Page
 ![Recommended Settings For Installation](https://drubuntu.github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
 2. Click the Add button
@@ -57,10 +59,7 @@ password: drupal
 9. note the ipv4 address and the ipv4 netmask somewhere.
 10. Power on your virtual Machine with Drubuntu
 11. Enter sudo dru-setip
-12. You'll see the following assistent:
-
-
-## VMware
+12. You'll see the following assistant:
 
 ## How to access Drupal<a name="access-drupal-project-wensites"></a>
 
