@@ -56,7 +56,7 @@ password: drupal
 
 4. choose virtual host only adapter
 
-![Choosing Host Only Adapter](http://drubuntu.github.io/drubuntu/images/wiki/vmware-host-only-adapter-settings.png)
+![Choosing Host Only Adapter](https://drubuntu.github.io/drubuntu/images/wiki/vmware-network-adapter-settings.png)
 
 
 ## VMware
