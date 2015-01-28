@@ -48,7 +48,7 @@ password: drupal
 
 ![Recommended Settings For Installation](https://drubuntu.github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
 
-2, Click the Add button
+2. Click the Add button
 
 3. choose virtual host only adapter
 
