@@ -49,7 +49,7 @@ password: drupal
 1. Go to Virtual Machines settins Page
 ![Recommended Settings For Installation](https://drubuntu.github.io/drubuntu/images/wiki/vmware-requirememts-installation.png)
 2. <img src="http://drubuntu.github.io/drubuntu/images/wiki/click.png" height="128px" widthh="128px" style="float:left;" />  Click the Add button
-3. choose virtual host only adapter
+3. <img src="http://drubuntu.github.io/drubuntu/images/wiki/select.png" height="128px" widthh="128px" style="float:left;" /> choose virtual host only adapter
 ![Choosing Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/vmware-network-adapter-settings.png)
 4. <img src="http://drubuntu.github.io/drubuntu/images/wiki/click.png" height="128px" widthh="128px" style="float:left;" /> click finish
 5. <img src="http://drubuntu.github.io/drubuntu/images/wiki/network-sharing-center.png" height="128px" widthh="128px" style="float:left;" /> Go to Network and sharing center in your windows control panel 
