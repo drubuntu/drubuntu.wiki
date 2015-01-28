@@ -58,6 +58,24 @@ password: drupal
 
 ![Choosing Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/vmware-network-adapter-settings.png)
 
+5. click finish
+
+6. Go to Network and sharing center in your windows control panel 
+
+7. click "Change adapter Settings" on the left side of the window.
+
+8. right click  VMware Network Adapter VMnet1 and select status.
+
+8. Click the details button
+
+9. note the ipv4 address and the ipv4 netmask somewhere.
+
+10 Power on your virtual Machine with Drubuntu
+
+11 Enter sudo dru-setip
+
+12 You'll see the following assistent:
+
 
 ## VMware
 
