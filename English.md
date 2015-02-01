@@ -1,6 +1,8 @@
 ## What is Drubuntu<a name="what-is-drubuntu"></a>
 
-Drubuntu is a development platform fpr Druüal 7 and drupal 8 based on Ubuntu. It brings a stabel and easy to use development server in addition to features like memcahce apc varnish uuploadprogress, etc. You are also able to install the desktop environment of Your choice. As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. 
+Drubuntu is a development platform for Druüal 7 and Drupal 8 based on Ubuntu. It brings a stable and easy to use development server in addition to features like Memcahced, APC, Varnish, Uploadprogress, etc. You are also able to install the desktop environment of Your choice. 
+
+As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. The Idea behind Drubuntu is to make the set up of a development environment as easy as possible. just put the iso into a virtual machine software and there you go. everything is fully automated so that you don't have to configure anything if you don't like to.
 
 ## Installation<a name="installation"></a>
 
