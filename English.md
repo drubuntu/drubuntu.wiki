@@ -108,7 +108,7 @@ dru-quickhelp
 ```
 Gives some quick hints about Drubuntu but nothing else than this wiki.
 
-Hint: Most of them requires `sudo` in front.
+**Hint**: Most of them requires `sudo` in front.
 
 ## Features<a name="features"></a>
 
@@ -121,10 +121,10 @@ Currently Drubuntu provides the following features:
 - GitHub's [Atom Text Editor](https://atom.github.io/atom)
 - [Aptana Studio 3](http://aptana.com)
 - Advanced git support for Aptana Studio 3
-- XdebugSupport for Aptana Studio 3
-- ProFtpD to exchange files with windows easily and support drupals installation fatures.
+- Xdebug Support for Aptana Studio 3
+- ProFTPd to exchange files with windows easily and support Drupal's installation features.
 - A collection of the most popular browsers to test your Drupal projects
-- Bootstrap 3 with sass for Drupal 7 (grunt sass and bootstrap are delivered)
+- [Bootstrap 3](http://getbootstrap.com) with sass for Drupal 7 (Grunt Sass and Bootstrap are delivered)
 
 ##Installation of features and desktop environments <a name="install-features"></a>
 
