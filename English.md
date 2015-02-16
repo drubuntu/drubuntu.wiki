@@ -1,8 +1,8 @@
-## What is Drubuntu<a name="what-is-drubuntu"></a>
+## What is Drubuntu <a name="what-is-drubuntu"></a>
 
 Drubuntu is a development platform for Druüal 7 and Drupal 8 based on Ubuntu. It brings a stable and easy to use development server in addition to features like Memcahced, APC, Varnish, Uploadprogress, etc. You are also able to install the desktop environment of Your choice. 
 
-As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. The Idea behind Drubuntu is to make the set up of a development environment as easy as possible. just put the iso into a virtual machine software and there you go. everything is fully automated so that you don't have to configure anything if you don't like to.
+As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. The Idea behind Drubuntu is to make the set up of a development environment as easy as possible. just put the ISO into a virtual machine software and there you go. everything is fully automated so that you don't have to configure anything if you don't like to.
 
 ## What you got!<a name="what-you-got"></a>
 
@@ -22,11 +22,11 @@ As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom 
 
 ## Installation<a name="installation"></a>
 
-There are two different Ways to install Drubuntu
+There are two different ways to install Drubuntu:
 
 ### in an existing system
 [click here](https://github.com/drubuntu/installation/blob/master/README.md/#installation)
-###From a downloadable ISO
+###From a downloadable ISO:
 [click here](https://github.com/drubuntu/installation/blob/master/README.md/#iso)
 
 ## Passwords<a name="passwords"></a>
@@ -56,7 +56,7 @@ User:     drupal
 password: drupal
 
 
-## Change passwords<a name="chage-passwords"></a>
+## Change passwords <a name="chage-passwords"></a>
 
 ###Change user password if you installed Drubuntu trough the ISO Image
 
@@ -68,13 +68,13 @@ sudo passwd drupal
 
 ### Change password for the MySQL Root user
 
-If you have installed drubuntu either trough the ISO or just with the script your MySQL password will be changed to MyRoot to be able to create databases while the initial setup runs. To change this enter
+If you have installed Drubuntu either trough the ISO or just with the script your MySQL password will be changed to MyRoot to be able to create databases while the initial setup runs. To change this enter:
 
 ```Shell
 mysql_secure_installation
 ```
 
-To chagne either drupal 7 or drupal 8 admin passsword enter  
+To change either Drupal 7 or Drupal 8 admin password enter:  
 
 ```Shell
 either
@@ -87,8 +87,10 @@ drush upwd admin --password="SOMEPASSWORD"
 ## List of commands <a name="commands"></a>
 
 Drububtu offers a few commands to interact quickly with your system, even when you are on an ssh-console or your teminal
-
-dru-setip setting up a second host only adapter to communicate with your windows host. [See also ](#host-only-adapter)
+```Shell
+dru-setip 
+```
+Setting up a second host only adapter to communicate with your windows host. [See also ](#host-only-adapter)
 ```Shell
 dru-newsite 
 ```
@@ -110,7 +112,7 @@ Hint: Most of them requires `sudo` in front.
 
 ## Features<a name="features"></a>
 
-Currently Drubuntu provides the following features:+
+Currently Drubuntu provides the following features:
 
 - APC for PHP
 - xDebug for PHP
@@ -126,10 +128,10 @@ Currently Drubuntu provides the following features:+
 
 ##Installation of features and desktop environments <a name="install-features"></a>
 
-For features: Enter sudo dru-features and choose a feature you like
-For Desktops: Enter dru-desktopchooser and choose the Desktop you like.
+For features: Enter `sudo dru-features` and choose a feature you like-
+For Desktops: Enter `dru-desktopchooser` and choose the Desktop you like.
 
-To see a selection of instalable desktop your can visit our [Website](drubuntu.github.io/drubuntu)
+To see a selection of installable desktops your can visit our [Website](drubuntu.github.io/drubuntu)
 
  <a name="desktops"></a>
 
@@ -144,8 +146,6 @@ To see a selection of instalable desktop your can visit our [Website](drubuntu.g
 - Xfce
 
 With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
-
----
 
 ## How to access Drupal<a name="access-drupal-project-websites"></a>
 You can access drupal in serveral differen way:
@@ -162,6 +162,8 @@ Enter `sudo dru-newite` and follow the advice.
 ## How to set up a sub domain<a name="subdomain-setup"></a>
 
 Enter `sudo dru-newsubdomain` and follow the advice.
+
+---
 
 ## How to set up an host only adapter to communicate with the vm's host<a name="host-only-adapter"></a>
 
