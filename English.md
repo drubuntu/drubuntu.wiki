@@ -58,7 +58,57 @@ password: drupal
 
 ## Change passwords<a name="chage-passwords"></a>
 
-## How to set up an host only adapter to comunicate with the vms host<a name="host-only-adapter"></a>
+## List of commands <a name="commands"></a>
+
+Drububtu offers a few commands to interact quickly with your system, even when you are on an ssh-console or your teminal
+
+dru-setip setting up a second host only adapter to communicate with your windows host. [See also ](#host-only-adapter)
+dru-addnewsite Adds a new multisitee for Drupal 7 or Drupal 8
+dru-addsubdomain Adds a subdomain for either Drupal 7 or Drupal 8
+dru-setwallpaper Changes the Wallpaer if you have a Desktop installed (currently not working)
+dru-quickhelp Gives some quick hints about Drubuntu but nothing else than this wiki.
+
+
+## Features<a name="features"></a>
+
+Currently Drubuntu provides the following features:+
+
+- APC for PHP
+- xDebug for PHP
+- [Memcahced](http://memcached.org/) for Drupal 7
+- [Varnish](https://www.varnish-cache.org/) for Drupal 7
+- GitHub's [Atom Text Editor](https://atom.github.io/atom)
+- [Aptana Studio 3](http://aptana.com)
+- Advanced git support for Aptana Studio 3
+- XdebugSupport for Aptana Studio 3
+- ProFtpD to exchange files with windows easily and support drupals installation fatures.
+- A collection of the most popular browsers to test your Drupal projects
+- Bootstrap 3 with sass for Drupal 7 (grunt sass and bootstrap are delivered)
+
+##Installation of features and desktop environments <a name="install-features"></a>
+
+For features: Enter sudo dru-features and choose a feature you like
+For Desktops: Enter dru-desktopchooser and choose the Desktop you like.
+
+To see a selection of instalable desktop your can visit our [Website](drubuntu.github.io/drubuntu)
+
+ <a name="desktops"></a>
+
+- Cinnamon
+- Enlightenment
+- Gonme 3
+- KDE
+- LXDE
+- MATE
+- Pantheon
+- Unity
+- Xfce
+
+With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
+
+---
+
+## How to set up an host only adapter to communicate with the vm's host<a name="host-only-adapter"></a>
 
 ##Virtual Box <a name="host-only-adapter"></a>
 
@@ -126,39 +176,3 @@ Enter sudo dru-newite and follow the advice.
 
 Enter sudo dru-newsubdomain and follow the advice.
 
-## Features<a name="features"></a>
-
-Currently Drubuntu provides the following features:+
-
-- APC for PHP
-- xDebug for PHP
-- [Memcahced](http://memcached.org/) for Drupal 7
-- [Varnish](https://www.varnish-cache.org/) for Drupal 7
-- GitHub's [Atom Text Editor](https://atom.github.io/atom)
-- [Aptana Studio 3](http://aptana.com)
-- Advanced git support for Aptana Studio 3
-- XdebugSupport for Aptana Studio 3
-- ProFtpD to exchange files with windows easily and support drupals installation fatures.
-- A collection of the most popular browsers to test your Drupal projects
-- Bootstrap 3 with sass for Drupal 7 (grunt sass and bootstrap are delivered)
-
-##Installation of features and desktop environments <a name="install-features"></a>
-
-For features: Enter sudo dru-features and choose a feature you like
-For Desktops: Enter dru-desktopchooser and choose the Desktop you like.
-
-To see a selection of instalable desktop your can visit our [Website](drubuntu.github.io/drubuntu)
-
- <a name="desktops"></a>
-
-- Cinnamon
-- Enlightenment
-- Gonme 3
-- KDE
-- LXDE
-- MATE
-- Pantheon
-- Unity
-- Xfce
-
-With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
