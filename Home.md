@@ -2,6 +2,7 @@
 <img src="http://drubuntu.github.io/drubuntu/images/wiki/wiki.png"
 </div>
 <div align="left">
+&nbsp;
 </div>
 # Welcome to Documentation
 
