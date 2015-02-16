@@ -19,7 +19,7 @@ choose your topic:
 
 [How to set up a second site?](https://github.com/drubuntu/drubuntu/wiki/English/#multi-site-setup)
 
-[How to add a sub domain to one of my sites?](https://github.com/drubuntu/drubuntu/wiki/English/#sub-domain-setup)
+[How to add a sub domain to one of my sites?](https://github.com/drubuntu/drubuntu/wiki/English/#subdomain-setup)
 
 [What kind of additional features are available?](https://github.com/drubuntu/drubuntu/wiki/English/#features)
 
