@@ -17,7 +17,7 @@ choose your topic:
 
 [How to access Drupal?](https://github.com/drubuntu/drubuntu/wiki/English/#access-drupal-project-websites)
 
-[How to set up a second site?](https://github.com/drubuntu/drubuntu/wiki/English/#multisite-setup)
+[How to set up a second site?](https://github.com/drubuntu/drubuntu/wiki/English/#multi-site-setup)
 
 [How to add a sub domain to one of my sites?](https://github.com/drubuntu/drubuntu/wiki/English/#sub-domain-setup)
 
