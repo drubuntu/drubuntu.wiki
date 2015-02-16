@@ -58,13 +58,39 @@ password: drupal
 
 ## Change passwords<a name="chage-passwords"></a>
 
+###Change user password if you installed Drubuntu trough the ISO Image
+
+if you are logged in as drupal and want to change your password type
+
+```Shell
+sudo passwd drupal
+```
+
+### Change password for the MySQL Root user
+
+If you have installed drubuntu either trough the ISO or just with the script your MySQL password will be changed to MyRoot to be able to create databases while the initial setup runs. To change this enter
+
+```Shell
+mysql_secure_installation
+```
+
+To chagne either drupal 7 or drupal 8 admin passsword enter  
+
+```Shell
+either
+cd /public_html/d7
+drush upwd admin --password="SOMEPASSWORD"
+or
+cd /public_html/d8
+drush upwd admin --password="SOMEPASSWORD"
+```
 ## List of commands <a name="commands"></a>
 
 Drububtu offers a few commands to interact quickly with your system, even when you are on an ssh-console or your teminal
 
 dru-setip setting up a second host only adapter to communicate with your windows host. [See also ](#host-only-adapter)
-dru-addnewsite Adds a new multisitee for Drupal 7 or Drupal 8
-dru-addsubdomain Adds a subdomain for either Drupal 7 or Drupal 8
+dru-newsite Adds a new multisitee for Drupal 7 or Drupal 8
+dru-newsubdomain Adds a subdomain for either Drupal 7 or Drupal 8
 dru-setwallpaper Changes the Wallpaer if you have a Desktop installed (currently not working)
 dru-quickhelp Gives some quick hints about Drubuntu but nothing else than this wiki.
 
@@ -107,6 +133,22 @@ To see a selection of instalable desktop your can visit our [Website](drubuntu.g
 With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
 
 ---
+
+## How to access Drupal<a name="access-drupal-project-websites"></a>
+You can access drupal in serveral differen way:
+
+Drupal 7 is reachable at http://drupal.dev  and www.drupal.dev
+
+Drupal8  is reachable at http://drupal8.dev and www.drupal8,dev
+
+If you like to use Windows to edit your site you can follow the guide above and add these domains to your hosts config file
+## How to set up a second site<a name="multisite-setup"></a>
+
+Enter sudo dru-newite and follow the advice.
+
+## How to set up a sub domain<a name="subdomain-setup"></a>
+
+Enter sudo dru-newsubdomain and follow the advice.
 
 ## How to set up an host only adapter to communicate with the vm's host<a name="host-only-adapter"></a>
 
@@ -158,21 +200,3 @@ Adjust the settings according to the iage brlow:
 12. You'll see the following assistant:
 <img src="http://drubuntu.github.io/drubuntu/images/wiki/setip.png"  style="float:left;" /> 
 13. After the reboot you can edit your Windows host file and access your sites on windows
-
-
-## How to access Drupal<a name="access-drupal-project-websites"></a>
-You can access drupal in serveral differen way:
-
-Drupal 7 is reachable at http://drupal.dev  and www.drupal.dev
-
-Drupal8  is reachable at http://drupal8.dev and www.drupal8,dev
-
-If you like to use Windows to edit your site you can follow the guide above and add these domains to your hosts config file
-## How to set up a second site<a name="multisite-setup"></a>
-
-Enter sudo dru-newite and follow the advice.
-
-## How to set up a sub domain<a name="subdomain-setup"></a>
-
-Enter sudo dru-newsubdomain and follow the advice.
-
