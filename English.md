@@ -54,6 +54,15 @@ password: drupal
 3. <img src="http://drubuntu.github.io/drubuntu/images/wiki/click.png" height="128px" widthh="128px" style="float:left;" />  Add the host only adapter to Windows.
 ![Adding Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/virtualbox-network-adding-host-only-adapter.png)
 
+4. Go to you machines settings page and select the network section. From the tabs in the right of the windows choose "Adapter 2". 
+
+Adjust the settings according to the iage brlow:
+
+![Second Network Adapter Settings](https://drubuntu.github.io//drubuntu/images/wiki/virtualbox-host-only-adapter-settings.png)
+
+
+
+
 ## VMware
 
 1. Go to Virtual Machines settings Page
