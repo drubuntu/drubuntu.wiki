@@ -70,7 +70,7 @@ Adjust the settings according to the iage brlow:
 12. <img src="http://drubuntu.github.io/drubuntu/images/wiki/terminal.png" height="128px" widthh="128px" style="float:left;" />  Enter sudo dru-setip
 13. You'll see the following assistant:
 14. After the reboot you can edit your Windows host file and access your sites on windows
-
+<img src="http://drubuntu.github.io/drubuntu/images/wiki/virtualbox-hosts.png" style="float:left;" />
 
 
 ## VMware
