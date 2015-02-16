@@ -1,3 +1,6 @@
+<div align="center"
+<img src="http://drubuntu.github.io/drubuntu/images/wiki/wiki" height="128px" widthh="128px" style="float:left;" /> 
+</div>
 # Welcome to Documentation
 
 choose your topic:
