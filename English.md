@@ -4,7 +4,7 @@ Drubuntu is a development platform for Druüal 7 and Drupal 8 based on Ubuntu. I
 
 As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. The Idea behind Drubuntu is to make the set up of a development environment as easy as possible. just put the iso into a virtual machine software and there you go. everything is fully automated so that you don't have to configure anything if you don't like to.
 
-## What you got!<a name="whatyougot"></a>
+## What you got!<a name="what-you-got"></a>
 
 - Apache MySql Lamp Server preconfigured
 - [Nodejs](http://nodejs.org/)
