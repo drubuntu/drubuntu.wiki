@@ -164,6 +164,7 @@ Enter `sudo dru-newite` and follow the advice.
 Enter `sudo dru-newsubdomain` and follow the advice.
 
 ---
+---
 
 ## How to set up an host only adapter to communicate with the vm's host<a name="host-only-adapter"></a>
 
