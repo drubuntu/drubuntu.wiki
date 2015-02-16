@@ -82,7 +82,7 @@ Adjust the settings according to the iage brlow:
 11. <img src="http://drubuntu.github.io/drubuntu/images/wiki/power.png" height="128px" width="128px" style="float:left;"  /> Power on your virtual Machine with Drubuntu
 12. <img src="http://drubuntu.github.io/drubuntu/images/wiki/terminal.png" height="128px" widthh="128px" style="float:left;" />  Enter sudo dru-setip
 13. You'll see the following assistant:
-<img src="http://drubuntu.github.io/drubuntu/images/wiki/setip.png"  style="float:left;" />
+<img src="http://drubuntu.github.io/drubuntu/images/wiki/virtualbox-setip.png"  style="float:left;" />
 14. After the reboot you can edit your Windows host file and access your sites on windows
 <img src="http://drubuntu.github.io/drubuntu/images/wiki/virtualbox-hosts.png" style="float:left;" />
 
