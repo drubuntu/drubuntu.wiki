@@ -128,13 +128,13 @@ Enter sudo dru-newsubdomain and follow the advice.
 Currently Drubuntu provides the following features:+
 
 - APC for PHP
-- xDebu for PHP
-- Memcahced for Drupal 7
-- Varnish for Drupal 7
-- Githubs Atom Text Editor
-- Aptana Studio 3
+- xDebug for PHP
+- [Memcahced](http://memcached.org/) for Drupal 7
+- [Varnish](https://www.varnish-cache.org/) for Drupal 7
+- GitHub's [Atom Text Editor](https://atom.github.io/atom)
+- [Aptana Studio 3](http://aptana.com)
 - Advanced git support for Aptana Studio 3
-- XdebugSupport for Apßtana Studio 3
+- XdebugSupport for Aptana Studio 3
 - ProFtpD to exchange files with windows easily and support drupals installation fatures.
 - A collection of the most popular browsers to test your Drupal projects
 - Bootstrap 3 with sass for Drupal 7 (grunt sass and bootstrap are delivered)
