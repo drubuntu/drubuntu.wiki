@@ -60,7 +60,7 @@ password: drupal
 
 ## How to set up an host only adapter to comunicate with the vms host<a name="host-only-adapter"></a>
 
-##Virtual Box
+##Virtual Box <a name="host-only-adapter"></a>
 
 1. Add an host Only adapter for Virtual Box by pressing CTRL+G and opening the network dialogue
 
