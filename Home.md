@@ -23,6 +23,6 @@ choose your topic:
 
 [What kind of additional features are available?](https://github.com/drubuntu/drubuntu/wiki/English/#features)
 
-[How to install additional features?](https://github.com/drubuntu/drubuntu/wiki/English/#install-desktops-and-features)
+[How to install additional features?](https://github.com/drubuntu/drubuntu/wiki/English/#install-features)
 
-[How to install additional desktop environments?](https://github.com/drubuntu/drubuntu/wiki/English/#install-desktops-and-features)
+[How to install additional desktop environments?](https://github.com/drubuntu/drubuntu/wiki/English/#install-features)
