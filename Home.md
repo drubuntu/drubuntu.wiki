@@ -1,9 +1,6 @@
 <div align="center">
 <img src="http://drubuntu.github.io/drubuntu/images/wiki/wiki.png"
 </div>
-<div align="left">
-&nbsp;
-</div>
 # Welcome to Documentation
 
 choose your topic:
@@ -33,4 +30,4 @@ choose your topic:
 
 [How to install additional desktop environments?](https://github.com/drubuntu/drubuntu/wiki/English/#install-features)
 
-[how to Update Drubuntu](https://github.com/drubuntu/drubuntu/wiki/English/#update)
+[How to update Drubuntu](https://github.com/drubuntu/drubuntu/wiki/English/#update)
