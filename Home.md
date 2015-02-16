@@ -8,7 +8,7 @@ choose your topic:
 
 [What ways to install Drubuntu are provided?](https://github.com/drubuntu/drubuntu/wiki/English/#installation)
 
-[What Passwords does Drubuntus automated installation set?](https://github.com/drubuntu/drubuntu/wiki/English/#passwords)
+[Witch passwords does Drubuntus automated installer set?](https://github.com/drubuntu/drubuntu/wiki/English/#passwords)
 
 [How to change passwords?](https://github.com/drubuntu/drubuntu/wiki/English/#change-passwords)
 
