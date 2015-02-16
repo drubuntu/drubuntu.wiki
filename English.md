@@ -168,7 +168,7 @@ Enter `sudo dru-newsubdomain` and follow the advice.
 We now have an easy way to update Drubuntu if you have installed a bet copy, already
 
 Shell```
-wget drubuntu.github.io/drubuntu/update.sh && chmod +x update.sh && sudo update.sh
+wget drubuntu.github.io/drubuntu/update.sh && chmod +x update.sh && sudo ./update.sh
 ```
 
 ---
