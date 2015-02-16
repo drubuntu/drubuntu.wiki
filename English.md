@@ -4,6 +4,19 @@ Drubuntu is a development platform for Druüal 7 and Drupal 8 based on Ubuntu. I
 
 As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom Text editor. The Idea behind Drubuntu is to make the set up of a development environment as easy as possible. just put the iso into a virtual machine software and there you go. everything is fully automated so that you don't have to configure anything if you don't like to.
 
+## What you got!<a name="whatyougot"></a>
+
+- Apache MySql Lamp Server preconfigured
+- [Nodejs](http://nodejs.org/)
+- [Grunt]()
+- [Git]()
+- [Drush 7.x](http://github.com/drush-ops/drush)
+- [Drupal 7.x](https://www.drubpal.org)
+- [Drupal 8.x](https://www.drupal.org/drupal-8.0)
+- + [Features](#features)
+- + [Desktops](#desktops)
+- + some script-fu to  handele multi-sites and subdomains as well as ip configuration.
+
 ## Installation<a name="installation"></a>
 
 There are two different Ways to install Drubuntu
@@ -132,6 +145,8 @@ For features: Enter sudo dru-features and choose a feature you like
 For Desktops: Enter dru-desktopchooser and choose the Desktop you like.
 
 To see a selection of instalable desktop your can visit our [Website](drubuntu.github.io/drubuntu)
+
+ <a name="desktops"></a>
 
 - Cinnamon
 - Enlightenment
