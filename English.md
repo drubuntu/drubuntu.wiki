@@ -106,7 +106,7 @@ dru-quickhelp
 ```
 Gives some quick hints about Drubuntu but nothing else than this wiki.
 
-hint: most of them requires `sudo` in front of it
+Hint: Most of them requires `sudo` in front.
 
 ## Features<a name="features"></a>
 
@@ -157,11 +157,11 @@ Drupal8  is reachable at http://drupal8.dev and www.drupal8,dev
 If you like to use Windows to edit your site you can follow the guide above and add these domains to your hosts config file
 ## How to set up a second site<a name="multisite-setup"></a>
 
-Enter sudo dru-newite and follow the advice.
+Enter `sudo dru-newite` and follow the advice.
 
 ## How to set up a sub domain<a name="subdomain-setup"></a>
 
-Enter sudo dru-newsubdomain and follow the advice.
+Enter `sudo dru-newsubdomain` and follow the advice.
 
 ## How to set up an host only adapter to communicate with the vm's host<a name="host-only-adapter"></a>
 
