@@ -89,11 +89,24 @@ drush upwd admin --password="SOMEPASSWORD"
 Drububtu offers a few commands to interact quickly with your system, even when you are on an ssh-console or your teminal
 
 dru-setip setting up a second host only adapter to communicate with your windows host. [See also ](#host-only-adapter)
-dru-newsite Adds a new multisitee for Drupal 7 or Drupal 8
-dru-newsubdomain Adds a subdomain for either Drupal 7 or Drupal 8
-dru-setwallpaper Changes the Wallpaer if you have a Desktop installed (currently not working)
-dru-quickhelp Gives some quick hints about Drubuntu but nothing else than this wiki.
+```Shell
+dru-newsite 
+```
+Adds a new multisitee for Drupal 7 or Drupal 8
+```Shell
+dru-newsubdomain 
+```
+Adds a subdomain for either Drupal 7 or Drupal 8
+```Shell
+dru-setwallpaper 
+```
+Changes the Wallpaer if you have a Desktop installed (currently not working)
+```Shell
+dru-quickhelp 
+```
+Gives some quick hints about Drubuntu but nothing else than this wiki.
 
+hint: most of them requires `sudo` in front of it
 
 ## Features<a name="features"></a>
 
