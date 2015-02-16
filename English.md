@@ -51,8 +51,6 @@ password: drupal
 2. <img src="http://drubuntu.github.io/drubuntu/images/wiki/click.png" height="128px" widthh="128px" style="float:left;" />  Click on host nly Adapters and then the add button on the right
 ![Choosing Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/virtualbox-network-host-only-adapter-dialog.png)
 
-![Host Only Adapter Added](https://drubuntu.github.io//drubuntu/images/wiki/virtualbox-host-only-adapter-added.png)
-
 3. <img src="http://drubuntu.github.io/drubuntu/images/wiki/click.png" height="128px" widthh="128px" style="float:left;" />  Add the host only adapter to Windows.
 ![Adding Host Only Adapter](https://drubuntu.github.io//drubuntu/images/wiki/virtualbox-network-adding-host-only-adapter.png)
 
