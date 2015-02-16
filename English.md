@@ -8,8 +8,11 @@ As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom 
 
 - Apache MySql Lamp Server preconfigured
 - [Nodejs](http://nodejs.org/)
-- [Grunt]()
-- [Git]()
+- [Ruby](https://www.ruby-lang.org)
+- [Sass](http://sass-lang.com/)
+- [Compass](http://compass-style.org/)
+- [Grunt](http://gruntjs.com/)
+- [Git](http://git-scm.com/)
 - [Drush 7.x](http://github.com/drush-ops/drush)
 - [Drupal 7.x](https://www.drubpal.org)
 - [Drupal 8.x](https://www.drupal.org/drupal-8.0)
