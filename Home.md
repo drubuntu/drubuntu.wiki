@@ -4,6 +4,8 @@ choose your topic:
 
 [What is Drubuntu?](https://github.com/drubuntu/drubuntu/wiki/English/#what-is-drubuntu)
 
+[What do you got?](https://github.com/drubuntu/drubuntu/wiki/English/#what-you-got)
+
 [What ways to install Drubuntu are provided?](https://github.com/drubuntu/drubuntu/wiki/English/#installation)
 
 [What Passwords does Drubuntus automated installation set?](https://github.com/drubuntu/drubuntu/wiki/English/#passwords)
