@@ -155,11 +155,11 @@ Drupal 7 is reachable at http://drupal.dev  and www.drupal.dev
 Drupal8  is reachable at http://drupal8.dev and www.drupal8,dev
 
 If you like to use Windows to edit your site you can follow the guide above and add these domains to your hosts config file
-## How to set up a second site<a name="multisite-setup"></a>
+## How to set up a second site <a name="multi-site-setup"></a>
 
 Enter `sudo dru-newite` and follow the advice.
 
-## How to set up a sub domain<a name="subdomain-setup"></a>
+## How to set up a sub domain <a name="subdomain-setup"></a>
 
 Enter `sudo dru-newsubdomain` and follow the advice.
 
