@@ -147,7 +147,7 @@ To see a selection of installable desktops your can visit our [Website](drubuntu
 
 With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
 
-## How to access Drupal<a name="access-drupal-project-websites"></a>
+## How to access Drupal <a name="access-drupal-project-websites"></a>
 You can access drupal in serveral differen way:
 
 Drupal 7 is reachable at http://drupal.dev  and www.drupal.dev
@@ -162,6 +162,14 @@ Enter `sudo dru-newite` and follow the advice.
 ## How to set up a sub domain <a name="subdomain-setup"></a>
 
 Enter `sudo dru-newsubdomain` and follow the advice.
+
+### How to update Drubuntu? <a name="update"></a>
+
+We now have an easy way to update Drubuntu if you have installed a bet copy, already
+
+Shell```
+wget drubuntu.github.io/drubuntu/update.sh && chmod +x update.sh && sudo update.sh
+```
 
 ---
 ---
