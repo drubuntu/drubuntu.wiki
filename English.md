@@ -1,4 +1,4 @@
-This is currently **deprecated **because Drubuntu is no longer aviable for 14.04 we are on 16.04 now
+This is currently **deprecated** because Drubuntu is no longer aviable for 14.04 we are on 16.04 now
 
 ## What is Drubuntu <a name="what-is-drubuntu"></a>
 
