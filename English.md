@@ -1,5 +1,3 @@
-This is currently **deprecated** because Drubuntu is no longer aviable for 14.04 we are on 16.04 now
-
 ## What is Drubuntu <a name="what-is-drubuntu"></a>
 
 Drubuntu is a development platform for Druüal 7 and Drupal 8 based on Ubuntu. It brings a stable and easy to use development server in addition to features like Memcahced, APC, Varnish, Uploadprogress, etc. You are also able to install the desktop environment of Your choice. 
