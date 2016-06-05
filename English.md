@@ -11,16 +11,13 @@ As development IDE you can either use Aptana Studio 3 or GitHubs brand new Atom 
 - Apache MySql Lamp Server preconfigured
 - [Nodejs](http://nodejs.org/)
 - [Ruby](https://www.ruby-lang.org)
-- [Sass](http://sass-lang.com/)
-- [Compass](http://compass-style.org/)
-- [Grunt](http://gruntjs.com/)
 - [Git](http://git-scm.com/)
 - [Drush 7.x](http://github.com/drush-ops/drush)
-- [Drupal 7.x](https://www.drubpal.org)
-- [Drupal 8.x](https://www.drupal.org/drupal-8.0)
+- [Drush 8.x ]() (http://github.com/drush-ops/drush)
+- [Drupal 7.x](https://www.drupal.org/project/drupal)
+- [Drupal 8.x](https://www.drupal.org/project/drupal)
 - + [Features](#features)
 - + [Desktops](#desktops)
-- + some script-fu to  handele multi-sites and subdomains as well as ip configuration.
 
 ## Installation<a name="installation"></a>
 
@@ -88,23 +85,6 @@ drush upwd admin --password="SOMEPASSWORD"
 ```
 ## List of commands <a name="commands"></a>
 
-Drububtu offers a few commands to interact quickly with your system, even when you are on an ssh-console or your teminal
-```Shell
-dru-setip 
-```
-Setting up a second host only adapter to communicate with your windows host. [See also ](#host-only-adapter)
-```Shell
-dru-newsite 
-```
-Adds a new multisitee for Drupal 7 or Drupal 8
-```Shell
-dru-newsubdomain 
-```
-Adds a subdomain for either Drupal 7 or Drupal 8
-```Shell
-dru-setwallpaper 
-```
-Changes the Wallpaer if you have a Desktop installed (currently not working)
 ```Shell
 dru-quickhelp 
 ```
@@ -121,12 +101,8 @@ Currently Drubuntu provides the following features:
 - [Memcahced](http://memcached.org/) for Drupal 7
 - [Varnish](https://www.varnish-cache.org/) for Drupal 7
 - GitHub's [Atom Text Editor](https://atom.github.io/atom)
-- [Aptana Studio 3](http://aptana.com)
-- Advanced git support for Aptana Studio 3
-- Xdebug Support for Aptana Studio 3
 - ProFTPd to exchange files with windows easily and support Drupal's installation features.
 - A collection of the most popular browsers to test your Drupal projects
-- [Bootstrap 3](http://getbootstrap.com) with sass for Drupal 7 (Grunt Sass and Bootstrap are delivered)
 
 ##Installation of features and desktop environments <a name="install-features"></a>
 
@@ -137,15 +113,16 @@ To see a selection of installable desktops your can visit our [Website](drubuntu
 
  <a name="desktops"></a>
 
-- Cinnamon
-- Enlightenment
-- Gonme 3
-- KDE
-- LXDE
-- MATE
-- Pantheon
-- Unity
-- Xfce
+1. Cinnamon
+2. Enlightenment (currently not redy for 16.04)
+3. Gnome 3
+4. KDE
+5. LXDE
+6. Mate
+7. Budgie
+8. Unity
+9. Xfce
+10 Pantheon (currently not stable for 16.04 use daily on your own risk!)
 
 With the exception of Unity all desktops are installed with less tools as possible to give your the most available freedom with the software we are choosing. 
 
@@ -157,32 +134,6 @@ Drupal 7 is reachable at http://drupal.dev  and www.drupal.dev
 Drupal8  is reachable at http://drupal8.dev and www.drupal8,dev
 
 If you like to use Windows to edit your site you can follow the guide above and add these domains to your hosts config file
-## How to set up a second site <a name="multi-site-setup"></a>
-
-Enter `sudo dru-newite` and follow the advice.
-
-## How to set up a sub domain <a name="subdomain-setup"></a>
-
-Enter `sudo dru-newsubdomain` and follow the advice.
-
-### How to update Drubuntu? <a name="update"></a>
-
-We now have an easy way to update Drubuntu if you have installed a beta copy, already
-
-```Shell
-wget drubuntu.github.io/drubuntu/update.sh && chmod +x update.sh && sudo ./update.sh
-```
-
-
-
-
-
-
-
-
-
-
-
 
 ---
 ---
